@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="server_uptime">服务器运行时间</string>
+    <string name="server_uptime_format_days">%1$d 天 %2$02d:%3$02d:%4$02d</string>
+    <string name="server_uptime_format_short">%1$02d:%2$02d:%3$02d</string>
     <string name="active_connections">活动连接</string>
     <string name="server_memory_usage">服务器内存占用</string>
     <string name="server_memory_uncapped">无上限</string>
