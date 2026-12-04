@@ -299,6 +299,15 @@
     <string name="app_name_notes">笔记</string>
     <string name="settings_app_icon_name_title">应用图标与名称</string>
     <string name="settings_app_icon_name_summary">自定义启动器图标与应用名称</string>
+    <!-- Tiles show the text before " (" only, so the Chinese name must come first. -->
+    <string-array name="app_icon_alias_entries">
+        <item>默认 (Shizuku+)</item>
+        <item>经典 (Shizuku)</item>
+        <item>系统服务 (System Service)</item>
+        <item>工具 (Tools)</item>
+        <item>文件 (Files)</item>
+        <item>笔记 (Notes)</item>
+    </string-array>
     <string name="settings_show_home_cards_outline">首页卡片边框</string>
     <string name="settings_show_home_cards_outline_summary">在首页卡片周围显示细微描边</string>
     <!-- Settings -->
