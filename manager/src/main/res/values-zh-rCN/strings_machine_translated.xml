@@ -528,7 +528,7 @@
     <string name="settings_switch_row_design_shape_thumb">形状滑块</string>
     <string name="switch_state_on">开启</string>
     <string name="switch_state_off">关闭</string>
-    <string name="settings_icon_morph_shape_classic">%1$s 经典</string>
+    <string name="settings_icon_morph_shape_classic">%1$s（经典）</string>
     <string name="settings_developer_category_unrestricted">不受限访问（有风险）</string>
     <string name="settings_unrestricted_app_data_title">不受限的应用数据访问</string>
     <string name="settings_unrestricted_app_data_summary">允许已授权应用读取和修改其他应用的私有数据：对 /data/data、Android/data 和 Android/obb 启用存储桥接、临时调试备份以及应用数据恢复。Neo Backup 和 SD Maid 需要它来访问应用数据。</string>
